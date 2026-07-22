@@ -116,7 +116,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
               <Phone className="h-5 w-5 text-brand-green" /> Call {WHATSAPP_DISPLAY}
             </a>
             <div className="flex items-center gap-2 text-white/60 pt-2">
-              <MapPin className="h-4 w-4 text-brand-green" /> Cape Town City Centre
+              <MapPin className="h-4 w-4 text-brand-green" /> Plein Residence, Cape Town
             </div>
           </div>
         </aside>
@@ -140,7 +140,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
               <Facebook className="h-4 w-4 text-brand-green" /> Facebook
             </a>
             <span className="inline-flex items-center gap-2">
-              <MapPin className="h-4 w-4 text-brand-green" /> Cape Town City Centre
+              <MapPin className="h-4 w-4 text-brand-green" /> Plein Residence, Cape Town
             </span>
           </div>
           <div>© {new Date().getFullYear()}</div>

@@ -140,13 +140,13 @@ function LessonsPage() {
         <div className="mt-16">
           <div className="text-center max-w-2xl mx-auto">
             <span className="text-xs font-bold uppercase tracking-widest text-brand-green">
-              The car you'll drive
+              Fresh off the lot
             </span>
             <h2 className="mt-2 text-3xl sm:text-4xl font-extrabold text-brand-navy">
-              Meet our training vehicle
+              Learn in our brand-new 2026 fleet
             </h2>
             <p className="mt-3 text-muted-foreground">
-              Know exactly what you'll be practising and testing in — no surprises on the day.
+              A 2026 model Toyota — modern, smooth, and exactly what you'll be trained and tested in.
             </p>
             <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-brand-navy text-white px-4 py-1.5 text-xs font-bold uppercase tracking-widest">
               <Settings2 className="h-3.5 w-3.5 text-brand-green" />
@@ -158,21 +158,21 @@ function LessonsPage() {
             <div className="rounded-2xl overflow-hidden border border-border bg-white shadow-sm md:row-span-2">
               <img
                 src={carExterior}
-                alt="Safety First Driving School branded Toyota parked in Cape Town City Centre"
+                alt="Safety First Driving School branded Toyota parked in Plein Residence, Cape Town"
                 className="w-full h-full object-cover aspect-[4/3] md:aspect-auto"
               />
               <div className="p-5">
                 <div className="text-xs font-bold uppercase tracking-widest text-brand-green">Exterior</div>
-                <div className="text-lg font-extrabold text-brand-navy">Our branded training car</div>
+                <div className="text-lg font-extrabold text-brand-navy">2026 model, ready to roll</div>
                 <p className="mt-1 text-sm text-muted-foreground">
-                  Modern, well-maintained and easy to handle — the same car you'll take for your test.
+                  Brand new for 2026 — sharp, reliable, and built for confident learners.
                 </p>
               </div>
             </div>
 
             {[
-              { src: interior1, title: "Dashboard & controls", note: "Clear layout, easy-to-reach controls — perfect for learning." },
-              { src: interior2, title: "Cabin & gear shift", note: "Comfortable manual cabin so you get real feel for the clutch and gears." },
+              { src: interior1, title: "Modern tech, zero stress", note: "Clean, intuitive dashboard so you focus on the road, not the buttons." },
+              { src: interior2, title: "Smooth from the start", note: "A brand-new manual cabin that gives you the real feel, lesson after lesson." },
             ].map((slot) => (
               <div key={slot.title} className="rounded-2xl overflow-hidden border border-border bg-white shadow-sm">
                 <img src={slot.src} alt={slot.title} className="w-full aspect-[4/3] object-cover" />

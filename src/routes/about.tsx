@@ -57,7 +57,7 @@ function AboutPage() {
               </div>
               <p className="mt-2 text-sm text-brand-navy">
                 Safety First Driving School is a small, family-run Code 8 school
-                based in Cape Town City Centre. We teach learners of all levels —
+                based in Plein Residence, Cape Town. We teach learners of all levels —
                 from first-time drivers to nervous returners — with patience,
                 honesty and a strong focus on real road safety, not just passing
                 the test.

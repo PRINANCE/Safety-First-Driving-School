@@ -121,6 +121,28 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "DrivingSchool",
+              name: "Safety First Driving School",
+              image: "https://safetyfirstdrivingschool.netlify.app/favicon.ico",
+              telephone: "+27686526045",
+              url: "https://safetyfirstdrivingschool.netlify.app",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "Plein Residence",
+                addressLocality: "Cape Town",
+                addressRegion: "Western Cape",
+                addressCountry: "ZA",
+              },
+              areaServed: "Cape Town",
+              priceRange: "R250 - R3650",
+            }),
+          }}
+        />
       </head>
       <body>
         {children}

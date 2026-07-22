@@ -90,7 +90,7 @@ function ContactPage() {
               <div className="text-xs uppercase tracking-widest text-white/60">
                 Location
               </div>
-              <div className="font-semibold">Cape Town City Centre</div>
+              <div className="font-semibold">Plein Residence, Cape Town</div>
             </div>
           </div>
         </div>
@@ -103,3 +103,4 @@ function ContactPage() {
     </section>
   );
 }
+ 

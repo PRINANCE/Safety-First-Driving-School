@@ -115,7 +115,7 @@ function Home() {
 
             <div className="mt-8 flex items-center gap-2 text-sm text-white/70">
               <MapPin className="h-4 w-4 text-brand-green" />
-              Cape Town City Centre · {WHATSAPP_DISPLAY}
+              Plein Residence, Cape Town · {WHATSAPP_DISPLAY}
             </div>
           </div>
 
