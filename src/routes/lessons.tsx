@@ -171,13 +171,13 @@ function LessonsPage() {
             </div>
 
             {[
-              { src: interior1, title: "Modern tech, zero stress", note: "Clean, intuitive dashboard so you focus on the road, not the buttons." },
-              { src: interior2, title: "Smooth from the start", note: "A brand-new manual cabin that gives you the real feel, lesson after lesson." },
+              { src: interior1, title: "Modern tech, zero stress", note: "Clean, intuitive dashboard so you focus on the road, not the buttons.", label: "Interior" },
+              { src: interior2, title: "Smooth from the start", note: "A brand-new manual cabin that gives you the real feel, lesson after lesson.", label: "Exterior" },
             ].map((slot) => (
               <div key={slot.title} className="rounded-2xl overflow-hidden border border-border bg-white shadow-sm">
                 <img src={slot.src} alt={slot.title} className="w-full aspect-[4/3] object-cover" />
                 <div className="p-5">
-                  <div className="text-xs font-bold uppercase tracking-widest text-brand-green">Interior</div>
+                  <div className="text-xs font-bold uppercase tracking-widest text-brand-green">{slot.label}</div>
                   <div className="text-lg font-extrabold text-brand-navy">{slot.title}</div>
                   <p className="mt-1 text-sm text-muted-foreground">{slot.note}</p>
                 </div>
